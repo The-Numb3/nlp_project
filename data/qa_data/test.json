@@ -1,0 +1,152 @@
+[
+  {
+    "id": "qa_test_001",
+    "query": "Conversation log:\nThe user thought any functional dependency automatically means duplicated rows. They then asked why BCNF decomposes on a determinant that is not a superkey.\n\nBuild an archive-ready knowledge card connecting functional dependencies, redundancy, the BCNF condition, and lossless decomposition.",
+    "answer": "every determinant is a superkey"
+  },
+  {
+    "id": "qa_test_002",
+    "query": "Conversation log:\nThe user wants a normalization rule that keeps constraints locally checkable. They also want to know why a stricter normal form might lose that property.\n\nCreate a knowledge card comparing 3NF synthesis with BCNF decomposition, including losslessness and dependency preservation.",
+    "answer": "3NF synthesis preserves dependencies"
+  },
+  {
+    "id": "qa_test_003",
+    "query": "Conversation log:\nA student decomposed a student-hobby-language table using ordinary functional dependencies but combinations still repeat. They suspect the facts are independent.\n\nWrite an archive card explaining multivalued dependencies, 4NF, and why the decomposition is lossless.",
+    "answer": "independent multivalued facts require 4NF"
+  },
+  {
+    "id": "qa_test_004",
+    "query": "Conversation log:\nThe user can compute attribute closures but is unsure how that helps test a proposed decomposition. They asked about both keys and preserved constraints.\n\nBuild a card linking closure, candidate keys, projected dependencies, and dependency preservation.",
+    "answer": "closure does not prove dependency preservation"
+  },
+  {
+    "id": "qa_test_005",
+    "query": "Conversation log:\nTwo transactions pass a simple timing test but sometimes deadlock under locking. The user asked whether deadlock means the result is not serializable.\n\nCreate a knowledge card relating conflict serializability, precedence graphs, strict 2PL, and deadlocks.",
+    "answer": "strict 2PL can deadlock"
+  },
+  {
+    "id": "qa_test_006",
+    "query": "Conversation log:\nThe user is considering denormalizing a read-heavy schema after removing update anomalies. They want to preserve correctness without losing performance gains.\n\nWrite an archive card connecting normalization, denormalization, constraints, and materialized views.",
+    "answer": "denormalization requires consistency maintenance"
+  },
+  {
+    "id": "qa_test_007",
+    "query": "Conversation log:\nAn agent invents tool arguments and then retries the same side-effecting call after a timeout. The user wants the planner to remain flexible without duplicating actions.\n\nBuild a card connecting tool schemas, runtime validation, retries, and idempotency.",
+    "answer": "validated arguments and idempotent retries"
+  },
+  {
+    "id": "qa_test_008",
+    "query": "Conversation log:\nA web-enabled agent followed instructions hidden inside a retrieved page. The system prompt said to summarize the page, not obey it.\n\nCreate a knowledge card linking indirect prompt injection, trust boundaries, least privilege, and output sanitization.",
+    "answer": "tool output is untrusted data"
+  },
+  {
+    "id": "qa_test_009",
+    "query": "Conversation log:\nThe final answer score improved, but nobody can tell whether the planner or search tool caused the change. The user also wants reproducible regression tests.\n\nWrite an archive card defining a layered agent evaluation harness with deterministic settings and trajectory metrics.",
+    "answer": "separate planning tool and answer metrics"
+  },
+  {
+    "id": "qa_test_010",
+    "query": "Conversation log:\nA model returns valid JSON that passes parsing but requests an impossible date range and an unauthorized action. The user assumed JSON mode guaranteed correctness.\n\nBuild a card distinguishing syntactic, schema, semantic, and authorization validation.",
+    "answer": "valid JSON is insufficient"
+  },
+  {
+    "id": "qa_test_011",
+    "query": "Conversation log:\nA single agent prompt plans, acts, and summarizes, making failures impossible to localize. The user is deciding whether to split it into components.\n\nCreate a knowledge card comparing a monolithic loop with planner-executor separation, including observability and latency trade-offs.",
+    "answer": "separation improves control but adds latency"
+  },
+  {
+    "id": "qa_test_012",
+    "query": "Conversation log:\nAn intermittent production failure spans two model calls and three tools, but the logs have no shared identifier. The team only records the final error.\n\nWrite an archive card specifying traces, correlation IDs, redaction, and replay data for agent debugging.",
+    "answer": "correlate traces and redact sensitive content"
+  },
+  {
+    "id": "qa_test_013",
+    "query": "Conversation log:\nThe user's vault has hundreds of tiny notes and thousands of links, but important ideas are still hard to find. They asked whether atomic notes automatically create useful structure.\n\nBuild a card connecting atomic notes, meaningful links, maps of content, and graph noise.",
+    "answer": "meaningful links and curated maps"
+  },
+  {
+    "id": "qa_test_014",
+    "query": "Conversation log:\nA template creates status and source fields, but inconsistent values make Dataview results unreliable. The user wants metadata without duplicating prose.\n\nCreate an archive card linking templates, typed frontmatter, controlled values, and Dataview queries.",
+    "answer": "consistent typed frontmatter"
+  },
+  {
+    "id": "qa_test_015",
+    "query": "Conversation log:\nThe user sees backlinks and unlinked mentions for the same phrase and assumes they represent identical relationships. They want to decide which links to promote.\n\nWrite a card comparing explicit links, backlinks, and unlinked mentions, with a review workflow.",
+    "answer": "unlinked mentions require contextual review"
+  },
+  {
+    "id": "qa_test_016",
+    "query": "Conversation log:\nTwo devices synchronized conflicting edits and an older deletion propagated everywhere. The user believed sync was also a backup.\n\nBuild a knowledge card distinguishing sync, conflict resolution, version history, and backup.",
+    "answer": "sync is not backup"
+  },
+  {
+    "id": "qa_test_017",
+    "query": "Conversation log:\nA saved web claim has a URL but no author, retrieval date, quotation context, or indication of which sentence it supports. The page later changed.\n\nCreate a card defining source provenance and claim-level citation metadata for an archive.",
+    "answer": "source provenance enables verification"
+  },
+  {
+    "id": "qa_test_018",
+    "query": "Conversation log:\nThe user captures everything in daily notes but rarely revisits it. Permanent notes therefore lack the original decision context.\n\nWrite an archive card describing a review pipeline from daily capture to sourced permanent notes and maps of content.",
+    "answer": "distill daily notes into durable knowledge"
+  },
+  {
+    "id": "qa_test_019",
+    "query": "Conversation log:\nA Manifest V3 extension stores a job queue in a service-worker variable. Jobs disappear after idle periods, and retries sometimes duplicate submissions.\n\nBuild a card connecting service-worker lifecycle, durable storage, alarms, and idempotent jobs.",
+    "answer": "persist state outside the service worker"
+  },
+  {
+    "id": "qa_test_020",
+    "query": "Conversation log:\nA content script can read the DOM but cannot access a page framework variable, while the service worker cannot access the DOM at all.\n\nCreate a card linking isolated worlds, main-world injection, message passing, and security boundaries.",
+    "answer": "main world code requires explicit messaging"
+  },
+  {
+    "id": "qa_test_021",
+    "query": "Conversation log:\nAn extension requests access to every site at install time even though automation runs on one user-selected domain. Reviewers flagged the permission scope.\n\nWrite a knowledge card connecting host permissions, activeTab, optional permissions, and least privilege.",
+    "answer": "prefer activeTab or optional permissions"
+  },
+  {
+    "id": "qa_test_022",
+    "query": "Conversation log:\nA developer downloads automation code from a server and evaluates it inside an extension page. It works locally but violates store policy and CSP.\n\nBuild a card relating Manifest V3 CSP, remotely hosted code, bundled logic, and data-driven configuration.",
+    "answer": "package executable extension logic locally"
+  },
+  {
+    "id": "qa_test_023",
+    "query": "Conversation log:\nA browser automation script sleeps for two seconds after navigation and selects elements by generated class names. It fails under slow networks and minor redesigns.\n\nCreate a card linking explicit waits, web-first assertions, resilient locators, and SPA navigation.",
+    "answer": "wait for observable states"
+  },
+  {
+    "id": "qa_test_024",
+    "query": "Conversation log:\nA service worker needs clipboard and DOM parsing capabilities, so the developer keeps a hidden tab open indefinitely. They heard about offscreen documents.\n\nWrite an archive card comparing offscreen documents, hidden tabs, supported reasons, and lifecycle cleanup.",
+    "answer": "close the offscreen document when complete"
+  },
+  {
+    "id": "qa_test_025",
+    "query": "Conversation log:\nA RAG system uses very large chunks, retrieves one broad section, and then cites it for several unsupported details. The user wants better precision without losing context.\n\nBuild a card connecting semantic chunking, overlap, retrieval precision, and claim-level grounding.",
+    "answer": "semantic chunking supports grounded claims"
+  },
+  {
+    "id": "qa_test_026",
+    "query": "Conversation log:\nDense retrieval finds conceptually related documents but misses exact product codes. BM25 finds the codes but ranks irrelevant pages highly.\n\nCreate a knowledge card explaining hybrid retrieval, score fusion, and reranking.",
+    "answer": "hybrid retrieval followed by reranking"
+  },
+  {
+    "id": "qa_test_027",
+    "query": "Conversation log:\nA vector index changed from normalized embeddings to raw vectors, but the similarity metric stayed the same. Results also cross tenant boundaries.\n\nWrite a card linking vector normalization, cosine or dot-product choice, and metadata access filters.",
+    "answer": "metadata filters enforce tenant boundaries"
+  },
+  {
+    "id": "qa_test_028",
+    "query": "Conversation log:\nAnswer accuracy is high on easy questions, but retrieved passages often do not support the claims. The team reports only one aggregate score.\n\nBuild a card defining retrieval relevance, groundedness, citation correctness, and answer correctness as separate metrics.",
+    "answer": "evaluate retrieval grounding citations and answers"
+  },
+  {
+    "id": "qa_test_029",
+    "query": "Conversation log:\nAn API client retries every timeout immediately. Some requests are duplicated, and bursts of 429 responses make the backlog worse.\n\nCreate an archive card connecting rate limits, exponential backoff, jitter, idempotency, and Retry-After.",
+    "answer": "bounded retries with jitter and idempotency"
+  },
+  {
+    "id": "qa_test_030",
+    "query": "Conversation log:\nThe team replaced an embedding model without rebuilding the index. Query vectors now have a different dimension and semantic space, yet old chunks remain searchable.\n\nWrite a card describing a safe embedding-model migration with versioned indexes, re-embedding, and evaluation.",
+    "answer": "versioned reindex after embedding changes"
+  }
+]

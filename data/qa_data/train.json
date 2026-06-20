@@ -1,0 +1,752 @@
+[
+  {
+    "id": "qa_train_001",
+    "query": "Conversation log:\nThe user asked whether a functional dependency itself duplicates data. Then they wanted a durable explanation rather than a one-line answer.\n\nBuild an archive-ready knowledge card about Functional dependencies and redundancy, explaining the connection between functional dependencies, update anomalies, and normalization.",
+    "answer": "poor schema design causes redundancy"
+  },
+  {
+    "id": "qa_train_002",
+    "query": "Conversation excerpt:\nA project discussion raised this question: whether a functional dependency itself duplicates data. The user wants to preserve the reasoning and supporting concepts.\n\nCreate an archive-ready card titled 'Functional dependencies and redundancy' that clarifies the connection between functional dependencies, update anomalies, and normalization.",
+    "answer": "poor schema design causes redundancy"
+  },
+  {
+    "id": "qa_train_003",
+    "query": "Notes from a technical conversation:\nThe unresolved point was whether a functional dependency itself duplicates data. The next step is to turn the discussion into reusable reference material.\n\nWrite a structured knowledge-card request for Functional dependencies and redundancy, covering the connection between functional dependencies, update anomalies, and normalization and the practical takeaway.",
+    "answer": "poor schema design causes redundancy"
+  },
+  {
+    "id": "qa_train_004",
+    "query": "Conversation log:\nThe user asked why a schema can satisfy 3NF but still violate BCNF. Then they wanted a durable explanation rather than a one-line answer.\n\nBuild an archive-ready knowledge card about BCNF and 3NF, explaining the stronger BCNF determinant rule and the dependency-preservation trade-off.",
+    "answer": "BCNF may sacrifice dependency preservation"
+  },
+  {
+    "id": "qa_train_005",
+    "query": "Conversation excerpt:\nA project discussion raised this question: why a schema can satisfy 3NF but still violate BCNF. The user wants to preserve the reasoning and supporting concepts.\n\nCreate an archive-ready card titled 'BCNF and 3NF' that clarifies the stronger BCNF determinant rule and the dependency-preservation trade-off.",
+    "answer": "BCNF may sacrifice dependency preservation"
+  },
+  {
+    "id": "qa_train_006",
+    "query": "Notes from a technical conversation:\nThe unresolved point was why a schema can satisfy 3NF but still violate BCNF. The next step is to turn the discussion into reusable reference material.\n\nWrite a structured knowledge-card request for BCNF and 3NF, covering the stronger BCNF determinant rule and the dependency-preservation trade-off and the practical takeaway.",
+    "answer": "BCNF may sacrifice dependency preservation"
+  },
+  {
+    "id": "qa_train_007",
+    "query": "Conversation log:\nThe user asked whether every useful decomposition has both desirable properties. Then they wanted a durable explanation rather than a one-line answer.\n\nBuild an archive-ready knowledge card about Lossless join and dependency preservation, explaining why lossless reconstruction and local dependency checking are separate guarantees.",
+    "answer": "lossless but not dependency preserving"
+  },
+  {
+    "id": "qa_train_008",
+    "query": "Conversation excerpt:\nA project discussion raised this question: whether every useful decomposition has both desirable properties. The user wants to preserve the reasoning and supporting concepts.\n\nCreate an archive-ready card titled 'Lossless join and dependency preservation' that clarifies why lossless reconstruction and local dependency checking are separate guarantees.",
+    "answer": "lossless but not dependency preserving"
+  },
+  {
+    "id": "qa_train_009",
+    "query": "Notes from a technical conversation:\nThe unresolved point was whether every useful decomposition has both desirable properties. The next step is to turn the discussion into reusable reference material.\n\nWrite a structured knowledge-card request for Lossless join and dependency preservation, covering why lossless reconstruction and local dependency checking are separate guarantees and the practical takeaway.",
+    "answer": "lossless but not dependency preserving"
+  },
+  {
+    "id": "qa_train_010",
+    "query": "Conversation log:\nThe user asked how to tell whether a determinant is a key. Then they wanted a durable explanation rather than a one-line answer.\n\nBuild an archive-ready knowledge card about Attribute closure and candidate keys, explaining using attribute closure to identify superkeys and minimal candidate keys.",
+    "answer": "minimal superkey by attribute closure"
+  },
+  {
+    "id": "qa_train_011",
+    "query": "Conversation excerpt:\nA project discussion raised this question: how to tell whether a determinant is a key. The user wants to preserve the reasoning and supporting concepts.\n\nCreate an archive-ready card titled 'Attribute closure and candidate keys' that clarifies using attribute closure to identify superkeys and minimal candidate keys.",
+    "answer": "minimal superkey by attribute closure"
+  },
+  {
+    "id": "qa_train_012",
+    "query": "Notes from a technical conversation:\nThe unresolved point was how to tell whether a determinant is a key. The next step is to turn the discussion into reusable reference material.\n\nWrite a structured knowledge-card request for Attribute closure and candidate keys, covering using attribute closure to identify superkeys and minimal candidate keys and the practical takeaway.",
+    "answer": "minimal superkey by attribute closure"
+  },
+  {
+    "id": "qa_train_013",
+    "query": "Conversation log:\nThe user asked why independent multi-valued facts create repeated combinations. Then they wanted a durable explanation rather than a one-line answer.\n\nBuild an archive-ready knowledge card about Multivalued dependencies and 4NF, explaining how multivalued dependencies motivate fourth normal form decomposition.",
+    "answer": "4NF requires superkey determinants"
+  },
+  {
+    "id": "qa_train_014",
+    "query": "Conversation excerpt:\nA project discussion raised this question: why independent multi-valued facts create repeated combinations. The user wants to preserve the reasoning and supporting concepts.\n\nCreate an archive-ready card titled 'Multivalued dependencies and 4NF' that clarifies how multivalued dependencies motivate fourth normal form decomposition.",
+    "answer": "4NF requires superkey determinants"
+  },
+  {
+    "id": "qa_train_015",
+    "query": "Notes from a technical conversation:\nThe unresolved point was why independent multi-valued facts create repeated combinations. The next step is to turn the discussion into reusable reference material.\n\nWrite a structured knowledge-card request for Multivalued dependencies and 4NF, covering how multivalued dependencies motivate fourth normal form decomposition and the practical takeaway.",
+    "answer": "4NF requires superkey determinants"
+  },
+  {
+    "id": "qa_train_016",
+    "query": "Conversation log:\nThe user asked why some redundancy appears only across three or more projections. Then they wanted a durable explanation rather than a one-line answer.\n\nBuild an archive-ready knowledge card about Join dependencies and 5NF, explaining the role of join dependencies in fifth normal form.",
+    "answer": "5NF join dependencies from candidate keys"
+  },
+  {
+    "id": "qa_train_017",
+    "query": "Conversation excerpt:\nA project discussion raised this question: why some redundancy appears only across three or more projections. The user wants to preserve the reasoning and supporting concepts.\n\nCreate an archive-ready card titled 'Join dependencies and 5NF' that clarifies the role of join dependencies in fifth normal form.",
+    "answer": "5NF join dependencies from candidate keys"
+  },
+  {
+    "id": "qa_train_018",
+    "query": "Notes from a technical conversation:\nThe unresolved point was why some redundancy appears only across three or more projections. The next step is to turn the discussion into reusable reference material.\n\nWrite a structured knowledge-card request for Join dependencies and 5NF, covering the role of join dependencies in fifth normal form and the practical takeaway.",
+    "answer": "5NF join dependencies from candidate keys"
+  },
+  {
+    "id": "qa_train_019",
+    "query": "Conversation log:\nThe user asked why one table can produce insertion, update, and deletion problems. Then they wanted a durable explanation rather than a one-line answer.\n\nBuild an archive-ready knowledge card about Normalization anomalies, explaining how repeated facts create the three classic modification anomalies.",
+    "answer": "redundancy causes modification anomalies"
+  },
+  {
+    "id": "qa_train_020",
+    "query": "Conversation excerpt:\nA project discussion raised this question: why one table can produce insertion, update, and deletion problems. The user wants to preserve the reasoning and supporting concepts.\n\nCreate an archive-ready card titled 'Normalization anomalies' that clarifies how repeated facts create the three classic modification anomalies.",
+    "answer": "redundancy causes modification anomalies"
+  },
+  {
+    "id": "qa_train_021",
+    "query": "Notes from a technical conversation:\nThe unresolved point was why one table can produce insertion, update, and deletion problems. The next step is to turn the discussion into reusable reference material.\n\nWrite a structured knowledge-card request for Normalization anomalies, covering how repeated facts create the three classic modification anomalies and the practical takeaway.",
+    "answer": "redundancy causes modification anomalies"
+  },
+  {
+    "id": "qa_train_022",
+    "query": "Conversation log:\nThe user asked why functional dependencies are simplified before synthesis. Then they wanted a durable explanation rather than a one-line answer.\n\nBuild an archive-ready knowledge card about Minimal covers and 3NF synthesis, explaining how a minimal cover feeds the dependency-preserving 3NF synthesis algorithm.",
+    "answer": "minimal cover 3NF synthesis"
+  },
+  {
+    "id": "qa_train_023",
+    "query": "Conversation excerpt:\nA project discussion raised this question: why functional dependencies are simplified before synthesis. The user wants to preserve the reasoning and supporting concepts.\n\nCreate an archive-ready card titled 'Minimal covers and 3NF synthesis' that clarifies how a minimal cover feeds the dependency-preserving 3NF synthesis algorithm.",
+    "answer": "minimal cover 3NF synthesis"
+  },
+  {
+    "id": "qa_train_024",
+    "query": "Notes from a technical conversation:\nThe unresolved point was why functional dependencies are simplified before synthesis. The next step is to turn the discussion into reusable reference material.\n\nWrite a structured knowledge-card request for Minimal covers and 3NF synthesis, covering how a minimal cover feeds the dependency-preserving 3NF synthesis algorithm and the practical takeaway.",
+    "answer": "minimal cover 3NF synthesis"
+  },
+  {
+    "id": "qa_train_025",
+    "query": "Conversation log:\nThe user asked why a comparison with NULL does not behave like ordinary equality. Then they wanted a durable explanation rather than a one-line answer.\n\nBuild an archive-ready knowledge card about SQL null and three-valued logic, explaining UNKNOWN in SQL three-valued logic and the correct use of IS NULL.",
+    "answer": "NULL comparisons yield UNKNOWN"
+  },
+  {
+    "id": "qa_train_026",
+    "query": "Conversation excerpt:\nA project discussion raised this question: why a comparison with NULL does not behave like ordinary equality. The user wants to preserve the reasoning and supporting concepts.\n\nCreate an archive-ready card titled 'SQL null and three-valued logic' that clarifies UNKNOWN in SQL three-valued logic and the correct use of IS NULL.",
+    "answer": "NULL comparisons yield UNKNOWN"
+  },
+  {
+    "id": "qa_train_027",
+    "query": "Notes from a technical conversation:\nThe unresolved point was why a comparison with NULL does not behave like ordinary equality. The next step is to turn the discussion into reusable reference material.\n\nWrite a structured knowledge-card request for SQL null and three-valued logic, covering UNKNOWN in SQL three-valued logic and the correct use of IS NULL and the practical takeaway.",
+    "answer": "NULL comparisons yield UNKNOWN"
+  },
+  {
+    "id": "qa_train_028",
+    "query": "Conversation log:\nThe user asked how locking relates to serial execution. Then they wanted a durable explanation rather than a one-line answer.\n\nBuild an archive-ready knowledge card about Conflict serializability and two-phase locking, explaining the relationship among precedence graphs, conflict serializability, and strict 2PL.",
+    "answer": "strict 2PL prevents cascading aborts"
+  },
+  {
+    "id": "qa_train_029",
+    "query": "Conversation excerpt:\nA project discussion raised this question: how locking relates to serial execution. The user wants to preserve the reasoning and supporting concepts.\n\nCreate an archive-ready card titled 'Conflict serializability and two-phase locking' that clarifies the relationship among precedence graphs, conflict serializability, and strict 2PL.",
+    "answer": "strict 2PL prevents cascading aborts"
+  },
+  {
+    "id": "qa_train_030",
+    "query": "Notes from a technical conversation:\nThe unresolved point was how locking relates to serial execution. The next step is to turn the discussion into reusable reference material.\n\nWrite a structured knowledge-card request for Conflict serializability and two-phase locking, covering the relationship among precedence graphs, conflict serializability, and strict 2PL and the practical takeaway.",
+    "answer": "strict 2PL prevents cascading aborts"
+  },
+  {
+    "id": "qa_train_031",
+    "query": "Conversation log:\nThe user asked why an agent alternates model reasoning with tool calls. Then they wanted a durable explanation rather than a one-line answer.\n\nBuild an archive-ready knowledge card about ReAct reasoning and acting, explaining how observations from tools update the next reasoning step.",
+    "answer": "reasoning action observation loop"
+  },
+  {
+    "id": "qa_train_032",
+    "query": "Conversation excerpt:\nA project discussion raised this question: why an agent alternates model reasoning with tool calls. The user wants to preserve the reasoning and supporting concepts.\n\nCreate an archive-ready card titled 'ReAct reasoning and acting' that clarifies how observations from tools update the next reasoning step.",
+    "answer": "reasoning action observation loop"
+  },
+  {
+    "id": "qa_train_033",
+    "query": "Notes from a technical conversation:\nThe unresolved point was why an agent alternates model reasoning with tool calls. The next step is to turn the discussion into reusable reference material.\n\nWrite a structured knowledge-card request for ReAct reasoning and acting, covering how observations from tools update the next reasoning step and the practical takeaway.",
+    "answer": "reasoning action observation loop"
+  },
+  {
+    "id": "qa_train_034",
+    "query": "Conversation log:\nThe user asked why a tool description is not enough to ensure a safe call. Then they wanted a durable explanation rather than a one-line answer.\n\nBuild an archive-ready knowledge card about Tool schemas and validation, explaining using typed schemas and runtime validation at the tool boundary.",
+    "answer": "validate tool arguments before execution"
+  },
+  {
+    "id": "qa_train_035",
+    "query": "Conversation excerpt:\nA project discussion raised this question: why a tool description is not enough to ensure a safe call. The user wants to preserve the reasoning and supporting concepts.\n\nCreate an archive-ready card titled 'Tool schemas and validation' that clarifies using typed schemas and runtime validation at the tool boundary.",
+    "answer": "validate tool arguments before execution"
+  },
+  {
+    "id": "qa_train_036",
+    "query": "Notes from a technical conversation:\nThe unresolved point was why a tool description is not enough to ensure a safe call. The next step is to turn the discussion into reusable reference material.\n\nWrite a structured knowledge-card request for Tool schemas and validation, covering using typed schemas and runtime validation at the tool boundary and the practical takeaway.",
+    "answer": "validate tool arguments before execution"
+  },
+  {
+    "id": "qa_train_037",
+    "query": "Conversation log:\nThe user asked why final-answer accuracy alone hides planning failures. Then they wanted a durable explanation rather than a one-line answer.\n\nBuild an archive-ready knowledge card about Agent evaluation harnesses, explaining separating planner, tool, trajectory, and final-answer measurements.",
+    "answer": "evaluate trajectories and tool use"
+  },
+  {
+    "id": "qa_train_038",
+    "query": "Conversation excerpt:\nA project discussion raised this question: why final-answer accuracy alone hides planning failures. The user wants to preserve the reasoning and supporting concepts.\n\nCreate an archive-ready card titled 'Agent evaluation harnesses' that clarifies separating planner, tool, trajectory, and final-answer measurements.",
+    "answer": "evaluate trajectories and tool use"
+  },
+  {
+    "id": "qa_train_039",
+    "query": "Notes from a technical conversation:\nThe unresolved point was why final-answer accuracy alone hides planning failures. The next step is to turn the discussion into reusable reference material.\n\nWrite a structured knowledge-card request for Agent evaluation harnesses, covering separating planner, tool, trajectory, and final-answer measurements and the practical takeaway.",
+    "answer": "evaluate trajectories and tool use"
+  },
+  {
+    "id": "qa_train_040",
+    "query": "Conversation log:\nThe user asked how instructions embedded in retrieved content can redirect an agent. Then they wanted a durable explanation rather than a one-line answer.\n\nBuild an archive-ready knowledge card about Indirect prompt injection, explaining treating tool output as untrusted data and enforcing instruction hierarchy.",
+    "answer": "retrieved content is untrusted data"
+  },
+  {
+    "id": "qa_train_041",
+    "query": "Conversation excerpt:\nA project discussion raised this question: how instructions embedded in retrieved content can redirect an agent. The user wants to preserve the reasoning and supporting concepts.\n\nCreate an archive-ready card titled 'Indirect prompt injection' that clarifies treating tool output as untrusted data and enforcing instruction hierarchy.",
+    "answer": "retrieved content is untrusted data"
+  },
+  {
+    "id": "qa_train_042",
+    "query": "Notes from a technical conversation:\nThe unresolved point was how instructions embedded in retrieved content can redirect an agent. The next step is to turn the discussion into reusable reference material.\n\nWrite a structured knowledge-card request for Indirect prompt injection, covering treating tool output as untrusted data and enforcing instruction hierarchy and the practical takeaway.",
+    "answer": "retrieved content is untrusted data"
+  },
+  {
+    "id": "qa_train_043",
+    "query": "Conversation log:\nThe user asked why repeated model runs can still differ. Then they wanted a durable explanation rather than a one-line answer.\n\nBuild an archive-ready knowledge card about Deterministic decoding, explaining the limits of temperature zero, greedy decoding, and reproducibility.",
+    "answer": "greedy decoding is not deterministic"
+  },
+  {
+    "id": "qa_train_044",
+    "query": "Conversation excerpt:\nA project discussion raised this question: why repeated model runs can still differ. The user wants to preserve the reasoning and supporting concepts.\n\nCreate an archive-ready card titled 'Deterministic decoding' that clarifies the limits of temperature zero, greedy decoding, and reproducibility.",
+    "answer": "greedy decoding is not deterministic"
+  },
+  {
+    "id": "qa_train_045",
+    "query": "Notes from a technical conversation:\nThe unresolved point was why repeated model runs can still differ. The next step is to turn the discussion into reusable reference material.\n\nWrite a structured knowledge-card request for Deterministic decoding, covering the limits of temperature zero, greedy decoding, and reproducibility and the practical takeaway.",
+    "answer": "greedy decoding is not deterministic"
+  },
+  {
+    "id": "qa_train_046",
+    "query": "Conversation log:\nThe user asked why simply filling the entire context window can hurt an agent. Then they wanted a durable explanation rather than a one-line answer.\n\nBuild an archive-ready knowledge card about Context windows and chunking, explaining balancing relevant context, chunk boundaries, and attention dilution.",
+    "answer": "retrieval still matters with long context"
+  },
+  {
+    "id": "qa_train_047",
+    "query": "Conversation excerpt:\nA project discussion raised this question: why simply filling the entire context window can hurt an agent. The user wants to preserve the reasoning and supporting concepts.\n\nCreate an archive-ready card titled 'Context windows and chunking' that clarifies balancing relevant context, chunk boundaries, and attention dilution.",
+    "answer": "retrieval still matters with long context"
+  },
+  {
+    "id": "qa_train_048",
+    "query": "Notes from a technical conversation:\nThe unresolved point was why simply filling the entire context window can hurt an agent. The next step is to turn the discussion into reusable reference material.\n\nWrite a structured knowledge-card request for Context windows and chunking, covering balancing relevant context, chunk boundaries, and attention dilution and the practical takeaway.",
+    "answer": "retrieval still matters with long context"
+  },
+  {
+    "id": "qa_train_049",
+    "query": "Conversation log:\nThe user asked why retrying a failed tool call can duplicate a side effect. Then they wanted a durable explanation rather than a one-line answer.\n\nBuild an archive-ready knowledge card about Retries and idempotency, explaining combining bounded retries with idempotency keys and error classification.",
+    "answer": "idempotency prevents duplicate tool actions"
+  },
+  {
+    "id": "qa_train_050",
+    "query": "Conversation excerpt:\nA project discussion raised this question: why retrying a failed tool call can duplicate a side effect. The user wants to preserve the reasoning and supporting concepts.\n\nCreate an archive-ready card titled 'Retries and idempotency' that clarifies combining bounded retries with idempotency keys and error classification.",
+    "answer": "idempotency prevents duplicate tool actions"
+  },
+  {
+    "id": "qa_train_051",
+    "query": "Notes from a technical conversation:\nThe unresolved point was why retrying a failed tool call can duplicate a side effect. The next step is to turn the discussion into reusable reference material.\n\nWrite a structured knowledge-card request for Retries and idempotency, covering combining bounded retries with idempotency keys and error classification and the practical takeaway.",
+    "answer": "idempotency prevents duplicate tool actions"
+  },
+  {
+    "id": "qa_train_052",
+    "query": "Conversation log:\nThe user asked why one model call should not always plan and act at once. Then they wanted a durable explanation rather than a one-line answer.\n\nBuild an archive-ready knowledge card about Planner-executor separation, explaining the observability and control benefits of separating planning from execution.",
+    "answer": "separate planning from execution"
+  },
+  {
+    "id": "qa_train_053",
+    "query": "Conversation excerpt:\nA project discussion raised this question: why one model call should not always plan and act at once. The user wants to preserve the reasoning and supporting concepts.\n\nCreate an archive-ready card titled 'Planner-executor separation' that clarifies the observability and control benefits of separating planning from execution.",
+    "answer": "separate planning from execution"
+  },
+  {
+    "id": "qa_train_054",
+    "query": "Notes from a technical conversation:\nThe unresolved point was why one model call should not always plan and act at once. The next step is to turn the discussion into reusable reference material.\n\nWrite a structured knowledge-card request for Planner-executor separation, covering the observability and control benefits of separating planning from execution and the practical takeaway.",
+    "answer": "separate planning from execution"
+  },
+  {
+    "id": "qa_train_055",
+    "query": "Conversation log:\nThe user asked why valid-looking JSON can still violate an application contract. Then they wanted a durable explanation rather than a one-line answer.\n\nBuild an archive-ready knowledge card about Structured output validation, explaining syntax parsing, schema validation, and semantic validation as distinct checks.",
+    "answer": "schema and semantic validation"
+  },
+  {
+    "id": "qa_train_056",
+    "query": "Conversation excerpt:\nA project discussion raised this question: why valid-looking JSON can still violate an application contract. The user wants to preserve the reasoning and supporting concepts.\n\nCreate an archive-ready card titled 'Structured output validation' that clarifies syntax parsing, schema validation, and semantic validation as distinct checks.",
+    "answer": "schema and semantic validation"
+  },
+  {
+    "id": "qa_train_057",
+    "query": "Notes from a technical conversation:\nThe unresolved point was why valid-looking JSON can still violate an application contract. The next step is to turn the discussion into reusable reference material.\n\nWrite a structured knowledge-card request for Structured output validation, covering syntax parsing, schema validation, and semantic validation as distinct checks and the practical takeaway.",
+    "answer": "schema and semantic validation"
+  },
+  {
+    "id": "qa_train_058",
+    "query": "Conversation log:\nThe user asked what must be recorded to debug a multi-step run. Then they wanted a durable explanation rather than a one-line answer.\n\nBuild an archive-ready knowledge card about Agent tracing and observability, explaining capturing prompts, tool calls, latency, errors, and correlation identifiers.",
+    "answer": "correlate model and tool events"
+  },
+  {
+    "id": "qa_train_059",
+    "query": "Conversation excerpt:\nA project discussion raised this question: what must be recorded to debug a multi-step run. The user wants to preserve the reasoning and supporting concepts.\n\nCreate an archive-ready card titled 'Agent tracing and observability' that clarifies capturing prompts, tool calls, latency, errors, and correlation identifiers.",
+    "answer": "correlate model and tool events"
+  },
+  {
+    "id": "qa_train_060",
+    "query": "Notes from a technical conversation:\nThe unresolved point was what must be recorded to debug a multi-step run. The next step is to turn the discussion into reusable reference material.\n\nWrite a structured knowledge-card request for Agent tracing and observability, covering capturing prompts, tool calls, latency, errors, and correlation identifiers and the practical takeaway.",
+    "answer": "correlate model and tool events"
+  },
+  {
+    "id": "qa_train_061",
+    "query": "Conversation log:\nThe user asked when a relationship should be a link instead of a tag. Then they wanted a durable explanation rather than a one-line answer.\n\nBuild an archive-ready knowledge card about Links and tags in Obsidian, explaining using links for semantic relationships and tags for broad classification.",
+    "answer": "links express relationships"
+  },
+  {
+    "id": "qa_train_062",
+    "query": "Conversation excerpt:\nA project discussion raised this question: when a relationship should be a link instead of a tag. The user wants to preserve the reasoning and supporting concepts.\n\nCreate an archive-ready card titled 'Links and tags in Obsidian' that clarifies using links for semantic relationships and tags for broad classification.",
+    "answer": "links express relationships"
+  },
+  {
+    "id": "qa_train_063",
+    "query": "Notes from a technical conversation:\nThe unresolved point was when a relationship should be a link instead of a tag. The next step is to turn the discussion into reusable reference material.\n\nWrite a structured knowledge-card request for Links and tags in Obsidian, covering using links for semantic relationships and tags for broad classification and the practical takeaway.",
+    "answer": "links express relationships"
+  },
+  {
+    "id": "qa_train_064",
+    "query": "Conversation log:\nThe user asked why very large notes become difficult to reuse. Then they wanted a durable explanation rather than a one-line answer.\n\nBuild an archive-ready knowledge card about Atomic notes, explaining the benefits and limits of keeping one durable idea per note.",
+    "answer": "atomic notes need context"
+  },
+  {
+    "id": "qa_train_065",
+    "query": "Conversation excerpt:\nA project discussion raised this question: why very large notes become difficult to reuse. The user wants to preserve the reasoning and supporting concepts.\n\nCreate an archive-ready card titled 'Atomic notes' that clarifies the benefits and limits of keeping one durable idea per note.",
+    "answer": "atomic notes need context"
+  },
+  {
+    "id": "qa_train_066",
+    "query": "Notes from a technical conversation:\nThe unresolved point was why very large notes become difficult to reuse. The next step is to turn the discussion into reusable reference material.\n\nWrite a structured knowledge-card request for Atomic notes, covering the benefits and limits of keeping one durable idea per note and the practical takeaway.",
+    "answer": "atomic notes need context"
+  },
+  {
+    "id": "qa_train_067",
+    "query": "Conversation log:\nThe user asked which metadata belongs in a note header. Then they wanted a durable explanation rather than a one-line answer.\n\nBuild an archive-ready knowledge card about YAML frontmatter, explaining using stable typed properties for status, sources, dates, and aliases.",
+    "answer": "stable structured frontmatter metadata"
+  },
+  {
+    "id": "qa_train_068",
+    "query": "Conversation excerpt:\nA project discussion raised this question: which metadata belongs in a note header. The user wants to preserve the reasoning and supporting concepts.\n\nCreate an archive-ready card titled 'YAML frontmatter' that clarifies using stable typed properties for status, sources, dates, and aliases.",
+    "answer": "stable structured frontmatter metadata"
+  },
+  {
+    "id": "qa_train_069",
+    "query": "Notes from a technical conversation:\nThe unresolved point was which metadata belongs in a note header. The next step is to turn the discussion into reusable reference material.\n\nWrite a structured knowledge-card request for YAML frontmatter, covering using stable typed properties for status, sources, dates, and aliases and the practical takeaway.",
+    "answer": "stable structured frontmatter metadata"
+  },
+  {
+    "id": "qa_train_070",
+    "query": "Conversation log:\nThe user asked how to navigate a collection without relying on folders alone. Then they wanted a durable explanation rather than a one-line answer.\n\nBuild an archive-ready knowledge card about Maps of content, explaining using a curated map of content as an evolving index of related notes.",
+    "answer": "curated map of content"
+  },
+  {
+    "id": "qa_train_071",
+    "query": "Conversation excerpt:\nA project discussion raised this question: how to navigate a collection without relying on folders alone. The user wants to preserve the reasoning and supporting concepts.\n\nCreate an archive-ready card titled 'Maps of content' that clarifies using a curated map of content as an evolving index of related notes.",
+    "answer": "curated map of content"
+  },
+  {
+    "id": "qa_train_072",
+    "query": "Notes from a technical conversation:\nThe unresolved point was how to navigate a collection without relying on folders alone. The next step is to turn the discussion into reusable reference material.\n\nWrite a structured knowledge-card request for Maps of content, covering using a curated map of content as an evolving index of related notes and the practical takeaway.",
+    "answer": "curated map of content"
+  },
+  {
+    "id": "qa_train_073",
+    "query": "Conversation log:\nThe user asked whether backlinks automatically create meaningful knowledge. Then they wanted a durable explanation rather than a one-line answer.\n\nBuild an archive-ready knowledge card about Backlinks and unlinked mentions, explaining distinguishing explicit links, backlinks, and unlinked textual mentions.",
+    "answer": "backlinks differ from unlinked mentions"
+  },
+  {
+    "id": "qa_train_074",
+    "query": "Conversation excerpt:\nA project discussion raised this question: whether backlinks automatically create meaningful knowledge. The user wants to preserve the reasoning and supporting concepts.\n\nCreate an archive-ready card titled 'Backlinks and unlinked mentions' that clarifies distinguishing explicit links, backlinks, and unlinked textual mentions.",
+    "answer": "backlinks differ from unlinked mentions"
+  },
+  {
+    "id": "qa_train_075",
+    "query": "Notes from a technical conversation:\nThe unresolved point was whether backlinks automatically create meaningful knowledge. The next step is to turn the discussion into reusable reference material.\n\nWrite a structured knowledge-card request for Backlinks and unlinked mentions, covering distinguishing explicit links, backlinks, and unlinked textual mentions and the practical takeaway.",
+    "answer": "backlinks differ from unlinked mentions"
+  },
+  {
+    "id": "qa_train_076",
+    "query": "Conversation log:\nThe user asked how consistent properties support dynamic indexes. Then they wanted a durable explanation rather than a one-line answer.\n\nBuild an archive-ready knowledge card about Templates and Dataview, explaining separating template-based capture from Dataview-based querying.",
+    "answer": "templates capture Dataview queries metadata"
+  },
+  {
+    "id": "qa_train_077",
+    "query": "Conversation excerpt:\nA project discussion raised this question: how consistent properties support dynamic indexes. The user wants to preserve the reasoning and supporting concepts.\n\nCreate an archive-ready card titled 'Templates and Dataview' that clarifies separating template-based capture from Dataview-based querying.",
+    "answer": "templates capture Dataview queries metadata"
+  },
+  {
+    "id": "qa_train_078",
+    "query": "Notes from a technical conversation:\nThe unresolved point was how consistent properties support dynamic indexes. The next step is to turn the discussion into reusable reference material.\n\nWrite a structured knowledge-card request for Templates and Dataview, covering separating template-based capture from Dataview-based querying and the practical takeaway.",
+    "answer": "templates capture Dataview queries metadata"
+  },
+  {
+    "id": "qa_train_079",
+    "query": "Conversation log:\nThe user asked why editing the same note on two devices can create conflicts. Then they wanted a durable explanation rather than a one-line answer.\n\nBuild an archive-ready knowledge card about Sync conflicts, explaining the difference between synchronization, backup, and conflict resolution.",
+    "answer": "sync is not backup"
+  },
+  {
+    "id": "qa_train_080",
+    "query": "Conversation excerpt:\nA project discussion raised this question: why editing the same note on two devices can create conflicts. The user wants to preserve the reasoning and supporting concepts.\n\nCreate an archive-ready card titled 'Sync conflicts' that clarifies the difference between synchronization, backup, and conflict resolution.",
+    "answer": "sync is not backup"
+  },
+  {
+    "id": "qa_train_081",
+    "query": "Notes from a technical conversation:\nThe unresolved point was why editing the same note on two devices can create conflicts. The next step is to turn the discussion into reusable reference material.\n\nWrite a structured knowledge-card request for Sync conflicts, covering the difference between synchronization, backup, and conflict resolution and the practical takeaway.",
+    "answer": "sync is not backup"
+  },
+  {
+    "id": "qa_train_082",
+    "query": "Conversation log:\nThe user asked how an archived claim can remain verifiable later. Then they wanted a durable explanation rather than a one-line answer.\n\nBuild an archive-ready knowledge card about Source metadata and provenance, explaining recording source URL, author, retrieval date, and claim-level context.",
+    "answer": "source provenance enables verification"
+  },
+  {
+    "id": "qa_train_083",
+    "query": "Conversation excerpt:\nA project discussion raised this question: how an archived claim can remain verifiable later. The user wants to preserve the reasoning and supporting concepts.\n\nCreate an archive-ready card titled 'Source metadata and provenance' that clarifies recording source URL, author, retrieval date, and claim-level context.",
+    "answer": "source provenance enables verification"
+  },
+  {
+    "id": "qa_train_084",
+    "query": "Notes from a technical conversation:\nThe unresolved point was how an archived claim can remain verifiable later. The next step is to turn the discussion into reusable reference material.\n\nWrite a structured knowledge-card request for Source metadata and provenance, covering recording source URL, author, retrieval date, and claim-level context and the practical takeaway.",
+    "answer": "source provenance enables verification"
+  },
+  {
+    "id": "qa_train_085",
+    "query": "Conversation log:\nThe user asked why adding links everywhere can make the graph less useful. Then they wanted a durable explanation rather than a one-line answer.\n\nBuild an archive-ready knowledge card about Graph density, explaining favoring meaningful typed connections over indiscriminate link volume.",
+    "answer": "meaningful links over link density"
+  },
+  {
+    "id": "qa_train_086",
+    "query": "Conversation excerpt:\nA project discussion raised this question: why adding links everywhere can make the graph less useful. The user wants to preserve the reasoning and supporting concepts.\n\nCreate an archive-ready card titled 'Graph density' that clarifies favoring meaningful typed connections over indiscriminate link volume.",
+    "answer": "meaningful links over link density"
+  },
+  {
+    "id": "qa_train_087",
+    "query": "Notes from a technical conversation:\nThe unresolved point was why adding links everywhere can make the graph less useful. The next step is to turn the discussion into reusable reference material.\n\nWrite a structured knowledge-card request for Graph density, covering favoring meaningful typed connections over indiscriminate link volume and the practical takeaway.",
+    "answer": "meaningful links over link density"
+  },
+  {
+    "id": "qa_train_088",
+    "query": "Conversation log:\nThe user asked how fleeting daily capture becomes reusable knowledge. Then they wanted a durable explanation rather than a one-line answer.\n\nBuild an archive-ready knowledge card about Daily and permanent notes, explaining reviewing daily notes and promoting durable ideas into permanent notes.",
+    "answer": "distill daily notes into permanent notes"
+  },
+  {
+    "id": "qa_train_089",
+    "query": "Conversation excerpt:\nA project discussion raised this question: how fleeting daily capture becomes reusable knowledge. The user wants to preserve the reasoning and supporting concepts.\n\nCreate an archive-ready card titled 'Daily and permanent notes' that clarifies reviewing daily notes and promoting durable ideas into permanent notes.",
+    "answer": "distill daily notes into permanent notes"
+  },
+  {
+    "id": "qa_train_090",
+    "query": "Notes from a technical conversation:\nThe unresolved point was how fleeting daily capture becomes reusable knowledge. The next step is to turn the discussion into reusable reference material.\n\nWrite a structured knowledge-card request for Daily and permanent notes, covering reviewing daily notes and promoting durable ideas into permanent notes and the practical takeaway.",
+    "answer": "distill daily notes into permanent notes"
+  },
+  {
+    "id": "qa_train_091",
+    "query": "Conversation log:\nThe user asked why extension background state disappears unexpectedly. Then they wanted a durable explanation rather than a one-line answer.\n\nBuild an archive-ready knowledge card about Manifest V3 service-worker lifecycle, explaining designing for an event-driven service worker that can be terminated.",
+    "answer": "persist state outside the service worker"
+  },
+  {
+    "id": "qa_train_092",
+    "query": "Conversation excerpt:\nA project discussion raised this question: why extension background state disappears unexpectedly. The user wants to preserve the reasoning and supporting concepts.\n\nCreate an archive-ready card titled 'Manifest V3 service-worker lifecycle' that clarifies designing for an event-driven service worker that can be terminated.",
+    "answer": "persist state outside the service worker"
+  },
+  {
+    "id": "qa_train_093",
+    "query": "Notes from a technical conversation:\nThe unresolved point was why extension background state disappears unexpectedly. The next step is to turn the discussion into reusable reference material.\n\nWrite a structured knowledge-card request for Manifest V3 service-worker lifecycle, covering designing for an event-driven service worker that can be terminated and the practical takeaway.",
+    "answer": "persist state outside the service worker"
+  },
+  {
+    "id": "qa_train_094",
+    "query": "Conversation log:\nThe user asked which extension component can access page DOM and privileged APIs. Then they wanted a durable explanation rather than a one-line answer.\n\nBuild an archive-ready knowledge card about Content scripts and background workers, explaining separating page interaction from extension-wide coordination.",
+    "answer": "content scripts manipulate page DOM"
+  },
+  {
+    "id": "qa_train_095",
+    "query": "Conversation excerpt:\nA project discussion raised this question: which extension component can access page DOM and privileged APIs. The user wants to preserve the reasoning and supporting concepts.\n\nCreate an archive-ready card titled 'Content scripts and background workers' that clarifies separating page interaction from extension-wide coordination.",
+    "answer": "content scripts manipulate page DOM"
+  },
+  {
+    "id": "qa_train_096",
+    "query": "Notes from a technical conversation:\nThe unresolved point was which extension component can access page DOM and privileged APIs. The next step is to turn the discussion into reusable reference material.\n\nWrite a structured knowledge-card request for Content scripts and background workers, covering separating page interaction from extension-wide coordination and the practical takeaway.",
+    "answer": "content scripts manipulate page DOM"
+  },
+  {
+    "id": "qa_train_097",
+    "query": "Conversation log:\nThe user asked why broad host access creates review and security costs. Then they wanted a durable explanation rather than a one-line answer.\n\nBuild an archive-ready knowledge card about Extension permissions, explaining using least privilege, optional permissions, and narrow host patterns.",
+    "answer": "request only necessary extension permissions"
+  },
+  {
+    "id": "qa_train_098",
+    "query": "Conversation excerpt:\nA project discussion raised this question: why broad host access creates review and security costs. The user wants to preserve the reasoning and supporting concepts.\n\nCreate an archive-ready card titled 'Extension permissions' that clarifies using least privilege, optional permissions, and narrow host patterns.",
+    "answer": "request only necessary extension permissions"
+  },
+  {
+    "id": "qa_train_099",
+    "query": "Notes from a technical conversation:\nThe unresolved point was why broad host access creates review and security costs. The next step is to turn the discussion into reusable reference material.\n\nWrite a structured knowledge-card request for Extension permissions, covering using least privilege, optional permissions, and narrow host patterns and the practical takeaway.",
+    "answer": "request only necessary extension permissions"
+  },
+  {
+    "id": "qa_train_100",
+    "query": "Conversation log:\nThe user asked how a content script asks a service worker to perform work. Then they wanted a durable explanation rather than a one-line answer.\n\nBuild an archive-ready knowledge card about Extension messaging, explaining message passing, asynchronous responses, and context boundaries.",
+    "answer": "extension contexts use message passing"
+  },
+  {
+    "id": "qa_train_101",
+    "query": "Conversation excerpt:\nA project discussion raised this question: how a content script asks a service worker to perform work. The user wants to preserve the reasoning and supporting concepts.\n\nCreate an archive-ready card titled 'Extension messaging' that clarifies message passing, asynchronous responses, and context boundaries.",
+    "answer": "extension contexts use message passing"
+  },
+  {
+    "id": "qa_train_102",
+    "query": "Notes from a technical conversation:\nThe unresolved point was how a content script asks a service worker to perform work. The next step is to turn the discussion into reusable reference material.\n\nWrite a structured knowledge-card request for Extension messaging, covering message passing, asynchronous responses, and context boundaries and the practical takeaway.",
+    "answer": "extension contexts use message passing"
+  },
+  {
+    "id": "qa_train_103",
+    "query": "Conversation log:\nThe user asked which storage mechanism should hold settings and cached state. Then they wanted a durable explanation rather than a one-line answer.\n\nBuild an archive-ready knowledge card about Extension storage, explaining comparing chrome.storage areas with page localStorage and in-memory globals.",
+    "answer": "use chrome.storage for durable state"
+  },
+  {
+    "id": "qa_train_104",
+    "query": "Conversation excerpt:\nA project discussion raised this question: which storage mechanism should hold settings and cached state. The user wants to preserve the reasoning and supporting concepts.\n\nCreate an archive-ready card titled 'Extension storage' that clarifies comparing chrome.storage areas with page localStorage and in-memory globals.",
+    "answer": "use chrome.storage for durable state"
+  },
+  {
+    "id": "qa_train_105",
+    "query": "Notes from a technical conversation:\nThe unresolved point was which storage mechanism should hold settings and cached state. The next step is to turn the discussion into reusable reference material.\n\nWrite a structured knowledge-card request for Extension storage, covering comparing chrome.storage areas with page localStorage and in-memory globals and the practical takeaway.",
+    "answer": "use chrome.storage for durable state"
+  },
+  {
+    "id": "qa_train_106",
+    "query": "Conversation log:\nThe user asked why an extension cannot freely execute remote scripts. Then they wanted a durable explanation rather than a one-line answer.\n\nBuild an archive-ready knowledge card about Content security policy, explaining how Manifest V3 CSP and remote-code restrictions shape implementation.",
+    "answer": "package executable code locally"
+  },
+  {
+    "id": "qa_train_107",
+    "query": "Conversation excerpt:\nA project discussion raised this question: why an extension cannot freely execute remote scripts. The user wants to preserve the reasoning and supporting concepts.\n\nCreate an archive-ready card titled 'Content security policy' that clarifies how Manifest V3 CSP and remote-code restrictions shape implementation.",
+    "answer": "package executable code locally"
+  },
+  {
+    "id": "qa_train_108",
+    "query": "Notes from a technical conversation:\nThe unresolved point was why an extension cannot freely execute remote scripts. The next step is to turn the discussion into reusable reference material.\n\nWrite a structured knowledge-card request for Content security policy, covering how Manifest V3 CSP and remote-code restrictions shape implementation and the practical takeaway.",
+    "answer": "package executable code locally"
+  },
+  {
+    "id": "qa_train_109",
+    "query": "Conversation log:\nThe user asked why a content script cannot directly see page JavaScript variables. Then they wanted a durable explanation rather than a one-line answer.\n\nBuild an archive-ready knowledge card about Isolated and main worlds, explaining the security boundary between isolated-world scripts and the page main world.",
+    "answer": "isolated world shares DOM only"
+  },
+  {
+    "id": "qa_train_110",
+    "query": "Conversation excerpt:\nA project discussion raised this question: why a content script cannot directly see page JavaScript variables. The user wants to preserve the reasoning and supporting concepts.\n\nCreate an archive-ready card titled 'Isolated and main worlds' that clarifies the security boundary between isolated-world scripts and the page main world.",
+    "answer": "isolated world shares DOM only"
+  },
+  {
+    "id": "qa_train_111",
+    "query": "Notes from a technical conversation:\nThe unresolved point was why a content script cannot directly see page JavaScript variables. The next step is to turn the discussion into reusable reference material.\n\nWrite a structured knowledge-card request for Isolated and main worlds, covering the security boundary between isolated-world scripts and the page main world and the practical takeaway.",
+    "answer": "isolated world shares DOM only"
+  },
+  {
+    "id": "qa_train_112",
+    "query": "Conversation log:\nThe user asked whether tab updates are enough to detect every navigation. Then they wanted a durable explanation rather than a one-line answer.\n\nBuild an archive-ready knowledge card about Navigation events, explaining choosing between tabs events and webNavigation for navigation-specific details.",
+    "answer": "webNavigation provides precise navigation events"
+  },
+  {
+    "id": "qa_train_113",
+    "query": "Conversation excerpt:\nA project discussion raised this question: whether tab updates are enough to detect every navigation. The user wants to preserve the reasoning and supporting concepts.\n\nCreate an archive-ready card titled 'Navigation events' that clarifies choosing between tabs events and webNavigation for navigation-specific details.",
+    "answer": "webNavigation provides precise navigation events"
+  },
+  {
+    "id": "qa_train_114",
+    "query": "Notes from a technical conversation:\nThe unresolved point was whether tab updates are enough to detect every navigation. The next step is to turn the discussion into reusable reference material.\n\nWrite a structured knowledge-card request for Navigation events, covering choosing between tabs events and webNavigation for navigation-specific details and the practical takeaway.",
+    "answer": "webNavigation provides precise navigation events"
+  },
+  {
+    "id": "qa_train_115",
+    "query": "Conversation log:\nThe user asked why fixed sleep durations make browser automation flaky. Then they wanted a durable explanation rather than a one-line answer.\n\nBuild an archive-ready knowledge card about Robust automation waits, explaining waiting for observable page states and using resilient selectors.",
+    "answer": "wait for explicit page conditions"
+  },
+  {
+    "id": "qa_train_116",
+    "query": "Conversation excerpt:\nA project discussion raised this question: why fixed sleep durations make browser automation flaky. The user wants to preserve the reasoning and supporting concepts.\n\nCreate an archive-ready card titled 'Robust automation waits' that clarifies waiting for observable page states and using resilient selectors.",
+    "answer": "wait for explicit page conditions"
+  },
+  {
+    "id": "qa_train_117",
+    "query": "Notes from a technical conversation:\nThe unresolved point was why fixed sleep durations make browser automation flaky. The next step is to turn the discussion into reusable reference material.\n\nWrite a structured knowledge-card request for Robust automation waits, covering waiting for observable page states and using resilient selectors and the practical takeaway.",
+    "answer": "wait for explicit page conditions"
+  },
+  {
+    "id": "qa_train_118",
+    "query": "Conversation log:\nThe user asked how a service worker handles work that requires a DOM. Then they wanted a durable explanation rather than a one-line answer.\n\nBuild an archive-ready knowledge card about Offscreen documents, explaining using an offscreen document only for supported DOM-dependent extension tasks.",
+    "answer": "offscreen document for DOM tasks"
+  },
+  {
+    "id": "qa_train_119",
+    "query": "Conversation excerpt:\nA project discussion raised this question: how a service worker handles work that requires a DOM. The user wants to preserve the reasoning and supporting concepts.\n\nCreate an archive-ready card titled 'Offscreen documents' that clarifies using an offscreen document only for supported DOM-dependent extension tasks.",
+    "answer": "offscreen document for DOM tasks"
+  },
+  {
+    "id": "qa_train_120",
+    "query": "Notes from a technical conversation:\nThe unresolved point was how a service worker handles work that requires a DOM. The next step is to turn the discussion into reusable reference material.\n\nWrite a structured knowledge-card request for Offscreen documents, covering using an offscreen document only for supported DOM-dependent extension tasks and the practical takeaway.",
+    "answer": "offscreen document for DOM tasks"
+  },
+  {
+    "id": "qa_train_121",
+    "query": "Conversation log:\nThe user asked why an embedding model cannot write the final answer. Then they wanted a durable explanation rather than a one-line answer.\n\nBuild an archive-ready knowledge card about Embeddings and generation, explaining separating semantic retrieval representations from generative synthesis.",
+    "answer": "embeddings retrieve models generate"
+  },
+  {
+    "id": "qa_train_122",
+    "query": "Conversation excerpt:\nA project discussion raised this question: why an embedding model cannot write the final answer. The user wants to preserve the reasoning and supporting concepts.\n\nCreate an archive-ready card titled 'Embeddings and generation' that clarifies separating semantic retrieval representations from generative synthesis.",
+    "answer": "embeddings retrieve models generate"
+  },
+  {
+    "id": "qa_train_123",
+    "query": "Notes from a technical conversation:\nThe unresolved point was why an embedding model cannot write the final answer. The next step is to turn the discussion into reusable reference material.\n\nWrite a structured knowledge-card request for Embeddings and generation, covering separating semantic retrieval representations from generative synthesis and the practical takeaway.",
+    "answer": "embeddings retrieve models generate"
+  },
+  {
+    "id": "qa_train_124",
+    "query": "Conversation log:\nThe user asked why one fixed chunking rule does not work for every corpus. Then they wanted a durable explanation rather than a one-line answer.\n\nBuild an archive-ready knowledge card about Chunk size and overlap, explaining balancing semantic completeness, retrieval precision, and duplicated context.",
+    "answer": "chunk overlap trades context and precision"
+  },
+  {
+    "id": "qa_train_125",
+    "query": "Conversation excerpt:\nA project discussion raised this question: why one fixed chunking rule does not work for every corpus. The user wants to preserve the reasoning and supporting concepts.\n\nCreate an archive-ready card titled 'Chunk size and overlap' that clarifies balancing semantic completeness, retrieval precision, and duplicated context.",
+    "answer": "chunk overlap trades context and precision"
+  },
+  {
+    "id": "qa_train_126",
+    "query": "Notes from a technical conversation:\nThe unresolved point was why one fixed chunking rule does not work for every corpus. The next step is to turn the discussion into reusable reference material.\n\nWrite a structured knowledge-card request for Chunk size and overlap, covering balancing semantic completeness, retrieval precision, and duplicated context and the practical takeaway.",
+    "answer": "chunk overlap trades context and precision"
+  },
+  {
+    "id": "qa_train_127",
+    "query": "Conversation log:\nThe user asked why vector search can miss an exact identifier. Then they wanted a durable explanation rather than a one-line answer.\n\nBuild an archive-ready knowledge card about Hybrid retrieval, explaining combining lexical and dense retrieval for complementary matching behavior.",
+    "answer": "hybrid lexical and dense retrieval"
+  },
+  {
+    "id": "qa_train_128",
+    "query": "Conversation excerpt:\nA project discussion raised this question: why vector search can miss an exact identifier. The user wants to preserve the reasoning and supporting concepts.\n\nCreate an archive-ready card titled 'Hybrid retrieval' that clarifies combining lexical and dense retrieval for complementary matching behavior.",
+    "answer": "hybrid lexical and dense retrieval"
+  },
+  {
+    "id": "qa_train_129",
+    "query": "Notes from a technical conversation:\nThe unresolved point was why vector search can miss an exact identifier. The next step is to turn the discussion into reusable reference material.\n\nWrite a structured knowledge-card request for Hybrid retrieval, covering combining lexical and dense retrieval for complementary matching behavior and the practical takeaway.",
+    "answer": "hybrid lexical and dense retrieval"
+  },
+  {
+    "id": "qa_train_130",
+    "query": "Conversation log:\nThe user asked why nearest-neighbor results are not always the best final context. Then they wanted a durable explanation rather than a one-line answer.\n\nBuild an archive-ready knowledge card about Reranking, explaining using a stronger relevance model after broad initial retrieval.",
+    "answer": "rerank a smaller candidate set"
+  },
+  {
+    "id": "qa_train_131",
+    "query": "Conversation excerpt:\nA project discussion raised this question: why nearest-neighbor results are not always the best final context. The user wants to preserve the reasoning and supporting concepts.\n\nCreate an archive-ready card titled 'Reranking' that clarifies using a stronger relevance model after broad initial retrieval.",
+    "answer": "rerank a smaller candidate set"
+  },
+  {
+    "id": "qa_train_132",
+    "query": "Notes from a technical conversation:\nThe unresolved point was why nearest-neighbor results are not always the best final context. The next step is to turn the discussion into reusable reference material.\n\nWrite a structured knowledge-card request for Reranking, covering using a stronger relevance model after broad initial retrieval and the practical takeaway.",
+    "answer": "rerank a smaller candidate set"
+  },
+  {
+    "id": "qa_train_133",
+    "query": "Conversation log:\nThe user asked whether cosine similarity and dot product are interchangeable. Then they wanted a durable explanation rather than a one-line answer.\n\nBuild an archive-ready knowledge card about Vector similarity metrics, explaining matching the distance metric to embedding normalization and index configuration.",
+    "answer": "normalization aligns cosine and dot product"
+  },
+  {
+    "id": "qa_train_134",
+    "query": "Conversation excerpt:\nA project discussion raised this question: whether cosine similarity and dot product are interchangeable. The user wants to preserve the reasoning and supporting concepts.\n\nCreate an archive-ready card titled 'Vector similarity metrics' that clarifies matching the distance metric to embedding normalization and index configuration.",
+    "answer": "normalization aligns cosine and dot product"
+  },
+  {
+    "id": "qa_train_135",
+    "query": "Notes from a technical conversation:\nThe unresolved point was whether cosine similarity and dot product are interchangeable. The next step is to turn the discussion into reusable reference material.\n\nWrite a structured knowledge-card request for Vector similarity metrics, covering matching the distance metric to embedding normalization and index configuration and the practical takeaway.",
+    "answer": "normalization aligns cosine and dot product"
+  },
+  {
+    "id": "qa_train_136",
+    "query": "Conversation log:\nThe user asked how to prevent retrieval from mixing tenants or obsolete documents. Then they wanted a durable explanation rather than a one-line answer.\n\nBuild an archive-ready knowledge card about Metadata filtering, explaining applying access, time, and document-type constraints alongside vector search.",
+    "answer": "metadata filters enforce structured constraints"
+  },
+  {
+    "id": "qa_train_137",
+    "query": "Conversation excerpt:\nA project discussion raised this question: how to prevent retrieval from mixing tenants or obsolete documents. The user wants to preserve the reasoning and supporting concepts.\n\nCreate an archive-ready card titled 'Metadata filtering' that clarifies applying access, time, and document-type constraints alongside vector search.",
+    "answer": "metadata filters enforce structured constraints"
+  },
+  {
+    "id": "qa_train_138",
+    "query": "Notes from a technical conversation:\nThe unresolved point was how to prevent retrieval from mixing tenants or obsolete documents. The next step is to turn the discussion into reusable reference material.\n\nWrite a structured knowledge-card request for Metadata filtering, covering applying access, time, and document-type constraints alongside vector search and the practical takeaway.",
+    "answer": "metadata filters enforce structured constraints"
+  },
+  {
+    "id": "qa_train_139",
+    "query": "Conversation log:\nThe user asked why attaching a URL does not prove every generated claim. Then they wanted a durable explanation rather than a one-line answer.\n\nBuild an archive-ready knowledge card about Grounding and citations, explaining linking individual claims to supporting retrieved passages.",
+    "answer": "citations must support individual claims"
+  },
+  {
+    "id": "qa_train_140",
+    "query": "Conversation excerpt:\nA project discussion raised this question: why attaching a URL does not prove every generated claim. The user wants to preserve the reasoning and supporting concepts.\n\nCreate an archive-ready card titled 'Grounding and citations' that clarifies linking individual claims to supporting retrieved passages.",
+    "answer": "citations must support individual claims"
+  },
+  {
+    "id": "qa_train_141",
+    "query": "Notes from a technical conversation:\nThe unresolved point was why attaching a URL does not prove every generated claim. The next step is to turn the discussion into reusable reference material.\n\nWrite a structured knowledge-card request for Grounding and citations, covering linking individual claims to supporting retrieved passages and the practical takeaway.",
+    "answer": "citations must support individual claims"
+  },
+  {
+    "id": "qa_train_142",
+    "query": "Conversation log:\nThe user asked why a fluent answer can hide a retrieval failure. Then they wanted a durable explanation rather than a one-line answer.\n\nBuild an archive-ready knowledge card about RAG evaluation, explaining measuring retrieval quality, groundedness, and answer correctness separately.",
+    "answer": "separate retrieval grounding and answer metrics"
+  },
+  {
+    "id": "qa_train_143",
+    "query": "Conversation excerpt:\nA project discussion raised this question: why a fluent answer can hide a retrieval failure. The user wants to preserve the reasoning and supporting concepts.\n\nCreate an archive-ready card titled 'RAG evaluation' that clarifies measuring retrieval quality, groundedness, and answer correctness separately.",
+    "answer": "separate retrieval grounding and answer metrics"
+  },
+  {
+    "id": "qa_train_144",
+    "query": "Notes from a technical conversation:\nThe unresolved point was why a fluent answer can hide a retrieval failure. The next step is to turn the discussion into reusable reference material.\n\nWrite a structured knowledge-card request for RAG evaluation, covering measuring retrieval quality, groundedness, and answer correctness separately and the practical takeaway.",
+    "answer": "separate retrieval grounding and answer metrics"
+  },
+  {
+    "id": "qa_train_145",
+    "query": "Conversation log:\nThe user asked when repeated prompt prefixes can reduce latency and cost. Then they wanted a durable explanation rather than a one-line answer.\n\nBuild an archive-ready knowledge card about Prompt caching, explaining the distinction between cacheable shared prefixes and changing request content.",
+    "answer": "prompt caching reuses stable prefixes"
+  },
+  {
+    "id": "qa_train_146",
+    "query": "Conversation excerpt:\nA project discussion raised this question: when repeated prompt prefixes can reduce latency and cost. The user wants to preserve the reasoning and supporting concepts.\n\nCreate an archive-ready card titled 'Prompt caching' that clarifies the distinction between cacheable shared prefixes and changing request content.",
+    "answer": "prompt caching reuses stable prefixes"
+  },
+  {
+    "id": "qa_train_147",
+    "query": "Notes from a technical conversation:\nThe unresolved point was when repeated prompt prefixes can reduce latency and cost. The next step is to turn the discussion into reusable reference material.\n\nWrite a structured knowledge-card request for Prompt caching, covering the distinction between cacheable shared prefixes and changing request content and the practical takeaway.",
+    "answer": "prompt caching reuses stable prefixes"
+  },
+  {
+    "id": "qa_train_148",
+    "query": "Conversation log:\nThe user asked how a client should react to transient API throttling. Then they wanted a durable explanation rather than a one-line answer.\n\nBuild an archive-ready knowledge card about Rate limits and backoff, explaining using exponential backoff, jitter, bounded retries, and request accounting.",
+    "answer": "bounded exponential backoff with jitter"
+  },
+  {
+    "id": "qa_train_149",
+    "query": "Conversation excerpt:\nA project discussion raised this question: how a client should react to transient API throttling. The user wants to preserve the reasoning and supporting concepts.\n\nCreate an archive-ready card titled 'Rate limits and backoff' that clarifies using exponential backoff, jitter, bounded retries, and request accounting.",
+    "answer": "bounded exponential backoff with jitter"
+  },
+  {
+    "id": "qa_train_150",
+    "query": "Notes from a technical conversation:\nThe unresolved point was how a client should react to transient API throttling. The next step is to turn the discussion into reusable reference material.\n\nWrite a structured knowledge-card request for Rate limits and backoff, covering using exponential backoff, jitter, bounded retries, and request accounting and the practical takeaway.",
+    "answer": "bounded exponential backoff with jitter"
+  }
+]
